@@ -14,5 +14,4 @@
 
 define('DEMO_DIR_PATH', plugin_dir_path(__DIR__) . 'franck-demo');
 
-require_once DEMO_DIR_PATH . '/rest/class-rest-api.php';
 require_once DEMO_DIR_PATH . '/options/class-demo-options.php';
